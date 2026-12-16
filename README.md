@@ -25,7 +25,7 @@
 - 📍 Dhaka, Bangladesh
 - 🚀 Building scalable web applications with the Laravel ecosystem and full-stack technologies
 - 🎯 Focused on clean architecture and user experience
-- 🔭 Currently working on: **Mini E-Commerce** (inventory, smart billing and e-commerce)
+- 🔭 Currently working on: **BrewBloom Coffee Platform** (started December 2026)
 
 ---
 
@@ -33,6 +33,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
+| [BrewBloom Coffee Platform](https://github.com/ShifaulHasan/brewbloom-coffee-platform) 🆕 | Coffee shop web app with drink customizer, AJAX cart and live table availability | Laravel 11, Tailwind CSS, Alpine.js, GSAP |
 | [Mini E-Commerce](https://github.com/ShifaulHasan/mini-ecommerce) | Inventory management, smart billing and e-commerce | Laravel, MySQL, Bootstrap |
 | [ExpensePro Plus](https://github.com/ShifaulHasan/expensepro_plus) | Daily expense manager | PHP, JavaScript |
 | [LMS](https://github.com/ShifaulHasan/LMS) | Library management system | PHP |
@@ -72,7 +73,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ShifaulHasan&theme=tokyo-night&hide_border=true" alt="Contribution graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/ShifaulHasan/ShifaulHasan/output/snake.svg" alt="Contribution snake animation" />
 </p>
 
 ---
