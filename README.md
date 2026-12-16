@@ -74,6 +74,10 @@
 </p>
 
 <p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/ShifaulHasan/ShifaulHasan/output/profile-night-rainbow.svg" alt="3D contribution graph" />
+</p>
+
+<p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/ShifaulHasan/ShifaulHasan/output/snake.svg" alt="Contribution snake animation" />
 </p>
 
